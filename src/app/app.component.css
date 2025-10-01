@@ -1,0 +1,102 @@
+.parent {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+.todo-container {
+    background: #fff;
+    color: #333;
+    border-radius: 1rem;
+    padding: 2rem;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    animation: fadeIn 1s ease-in-out;
+  }
+
+  .todo-list {
+    max-height: 300px;  
+    overflow-y: auto;   
+    padding-right: 5px;  
+  }
+
+  .todo-list::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .todo-list::-webkit-scrollbar-thumb {
+    background: #764ba2;
+    border-radius: 4px;
+  }
+  
+  .todo-list::-webkit-scrollbar-thumb:hover {
+    background: #5a3ea0;
+  }
+
+  /* Untuk layar kecil (HP < 576px) */
+@media (max-width: 576px) {
+    .todo-list {
+      max-height: 200px; /* lebih pendek biar muat di layar HP */
+    }
+  }
+  
+  /* Untuk tablet (<=768px) */
+  @media (max-width: 768px) {
+    .todo-list {
+      max-height: 250px;
+    }
+  }
+
+  .todo-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #5a3ea0;
+  }
+  .form-control, .form-select {
+    border-radius: 0.75rem;
+  }
+  .btn-custom {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border: none;
+    border-radius: 0.75rem;
+    color: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .btn-custom:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(118, 75, 162, 0.4);
+  }
+  .todo-item {
+    background: #f9f9f9;
+    border-radius: 0.75rem;
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+  }
+  .todo-item:hover {
+    background: #eee;
+    transform: translateX(4px);
+  }
+  .badge {
+    font-size: 0.75rem;
+    border-radius: 0.5rem;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .task-check:checked + .form-check-label {
+    text-decoration: line-through;
+    color: #888;
+  }
+  
